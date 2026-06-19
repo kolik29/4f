@@ -1,9 +1,12 @@
-import { TextareaAutosize, TextField } from "@mui/material"
+import { TextField } from "@mui/material"
+import type { InputTextareaType } from "../../../types/InputType"
 
-const InputTextarea = ({id, label}: {id: string, label: string}) => {
+const InputTextarea = ({name, id, label}: InputTextareaType) => {
     return (
         <>
-            <TextField 
+            <TextField
+                fullWidth
+                name={name}
                 id={id}
                 label={label}
                 multiline

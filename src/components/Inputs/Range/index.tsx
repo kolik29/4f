@@ -1,19 +1,23 @@
 import { Slider, Typography } from "@mui/material"
+import type { InputRangeType } from "../../../types/InputType"
 
-const InputRange = ({id, label}: {id: string, label: string}) => {
+const InputRange = ({name, id, label, min, max = 0}: InputRangeType) => {
+    const defaultValue = Math.floor(max / 2)
+
     return (
         <>
             <Typography id={id} gutterBottom>
                 {label}
             </Typography>
             <Slider
+                name={name}
                 size="small"
-                defaultValue={5}
+                defaultValue={defaultValue}
                 aria-label="Small"
                 valueLabelDisplay="auto"
                 step={1}
-                min={1}
-                max={10}
+                min={min}
+                max={max}
                 aria-labelledby={id}
             />
         </>
