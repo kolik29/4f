@@ -25,6 +25,7 @@ export type InputRangeType = InputType & {
 }
 
 export type InputSelectType = InputType & {
+    onChange?: SelectProps<string>['onChange']
     options: Array<InputOptionsType>
 }
 
@@ -34,7 +35,6 @@ export type InputCheckboxType = InputType & {
 }
 
 export type InputTableType = InputType & {
-    addButtonLabel: string
     columns: Array<{
         name: string
         label: string,

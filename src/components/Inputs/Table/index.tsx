@@ -16,7 +16,7 @@ const createEmptyForm = (columns: any[]) => {
     }, {} as Record<string, any>);
 };
 
-const InputTable = ({ name, id, label, addButtonLabel, columns }: InputTableType) => {
+const InputTable = ({ name, id, label, columns }: InputTableType) => {
     const [open, setOpen] = useState(false);
     const [rows, setRows] = useState<Record<string, any>[]>([]);
     const [formData, setFormData] = useState<Record<string, any>>(() => createEmptyForm(columns));
@@ -44,7 +44,7 @@ const InputTable = ({ name, id, label, addButtonLabel, columns }: InputTableType
 
     return (
         <>
-            <Grid container spacing={2}>
+            <Grid container spacing={2} id={name}>
                 <Grid size={{ xs: 12 }}>
                     <Typography gutterBottom>{label}</Typography>
                 </Grid>

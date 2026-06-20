@@ -6,7 +6,6 @@ import InputTextarea from "../Inputs/Textarea"
 import { Button, Typography } from "@mui/material"
 import InputCheckbox from "../Inputs/Checkbox"
 import InputTable from "../Inputs/Table"
-import cn from "classnames"
 import Grid from "@mui/material/Grid"
 import Divider from '@mui/material/Divider';
 import { WEAPON_TYPES } from "../../constants/weapons"
@@ -43,16 +42,28 @@ const Form = () => {
                         label="Происхождение"
                         options={[
                             {
-                                value: "Простолюдин",
-                                label: "Простолюдин"
+                                value: "Ад",
+                                label: "Ад"
                             },
                             {
-                                value: "Аристократ",
-                                label: "Аристократ"
+                                value: "Рай",
+                                label: "Рай"
                             },
                             {
-                                value: "3",
-                                label: "3"
+                                value: "Смерть",
+                                label: "Смерть"
+                            },
+                            {
+                                value: "Чума",
+                                label: "Чума"
+                            },
+                            {
+                                value: "Война",
+                                label: "Война"
+                            },
+                            {
+                                value: "Голод",
+                                label: "Голод"
                             }
                         ]}
                     ></InputSelect>
@@ -365,7 +376,6 @@ const Form = () => {
                         name="attacks"
                         id="attacks"
                         label="Атаки оружием"
-                        addButtonLabel="Добавить оружие"
                         columns={[
                             {
                                 name: "name",
